@@ -4,7 +4,7 @@
 
 <p align="center"><b>TV LG webOS · Android · Windows</b><br>
 <a href="https://github.com/medioman-ita/MedioPlayer/releases/latest">⬇️ Scarica / Download — versione / version 1.0</a><br>
-<a href="#-donazioni--donate">❤️ Sostieni il progetto / Support the project</a></p>
+<a href="#donazioni--donate">❤️ Sostieni il progetto / Support the project</a></p>
 
 ---
 
@@ -106,7 +106,7 @@
 
 ---
 
-## ❤️ Donazioni / Donate
+## Donazioni / Donate
 
 🇮🇹 MedioPlayer è gratuito e senza pubblicità. Se ti è utile, puoi offrirmi un caffè con PayPal: inquadra il codice con il telefono oppure apri il link.
 
