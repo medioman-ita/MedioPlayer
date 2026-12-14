@@ -3,7 +3,8 @@
 <h1 align="center">MedioPlayer</h1>
 
 <p align="center"><b>TV LG webOS · Android · Windows</b><br>
-<a href="https://github.com/medioman-ita/MedioPlayer/releases/latest">⬇️ Scarica / Download — versione / version 1.0</a></p>
+<a href="https://github.com/medioman-ita/MedioPlayer/releases/latest">⬇️ Scarica / Download — versione / version 1.0</a><br>
+<a href="#-donazioni--donate">❤️ Sostieni il progetto / Support the project</a></p>
 
 ---
 
@@ -102,6 +103,17 @@
 - Customizable home: Favourites, Favourite channels and "Browse" cards can be rearranged freely
 - History, favourites and settings are kept after reinstalling or updating
 - **9 languages**: Italian, English, German, French, Portuguese, Spanish, Russian, Chinese and Japanese, chosen automatically from the device language
+
+---
+
+## ❤️ Donazioni / Donate
+
+🇮🇹 MedioPlayer è gratuito e senza pubblicità. Se ti è utile, puoi offrirmi un caffè con PayPal: inquadra il codice con il telefono oppure apri il link.
+
+🇬🇧 MedioPlayer is free and ad-free. If you find it useful, you can buy me a coffee with PayPal: scan the code with your phone or open the link.
+
+<p align="center"><a href="https://www.paypal.me/mediomanITA/2EUR"><img src="donazione-qr.png" alt="PayPal: paypal.me/mediomanITA/2EUR" width="220"></a><br>
+<a href="https://www.paypal.me/mediomanITA/2EUR"><b>paypal.me/mediomanITA/2EUR</b></a></p>
 
 ---
 
