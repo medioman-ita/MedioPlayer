@@ -3,7 +3,7 @@
 <h1 align="center">MedioPlayer</h1>
 
 <p align="center"><b>TV LG webOS · Android · Windows · Linux</b><br>
-<a href="https://github.com/medioman-ita/MedioPlayer/releases/latest">⬇️ Scarica / Download — versione / version 1.0.3</a><br>
+<a href="https://github.com/medioman-ita/MedioPlayer/releases/latest">⬇️ Scarica / Download — versione / version 1.0.4</a><br>
 <a href="#donazioni--donate">❤️ Sostieni il progetto / Support the project</a></p>
 
 ---
@@ -15,15 +15,15 @@
 ### Scarica
 | File | Dispositivo |
 |---|---|
-| `MedioPlayer-1.0.3-webOS.ipk` | TV LG webOS (Homebrew Channel o Developer Mode) |
-| `MedioPlayer-1.0.3.apk` | Android 5.0 o successivo |
-| `MedioPlayer-Setup-1.0.3.exe` | Windows 10/11 a 64 bit |
-| `MedioPlayer-1.0.3-linux-x86_64.AppImage` | Linux a 64 bit (qualsiasi distribuzione) |
-| `MedioPlayer-1.0.3-linux-amd64.deb` | Ubuntu, Debian, Linux Mint |
+| `MedioPlayer-1.0.4-webOS.ipk` | TV LG webOS (Homebrew Channel o Developer Mode) |
+| `MedioPlayer-1.0.4.apk` | Android 5.0 o successivo |
+| `MedioPlayer-Setup-1.0.4.exe` | Windows 10/11 a 64 bit |
+| `MedioPlayer-1.0.4-linux-x86_64.AppImage` | Linux a 64 bit (qualsiasi distribuzione) |
+| `MedioPlayer-1.0.4-linux-amd64.deb` | Ubuntu, Debian, Linux Mint |
 
 ### Funzioni
 **Sorgenti**
-- Chiavette e dischi USB, memoria del telefono, scheda SD e **memorie USB OTG**, dischi e cartelle del PC
+- Chiavette e dischi USB, memoria del telefono, scheda SD e **memorie USB OTG**, dischi, cartelle e chiavette del PC (**Memoria interna e USB**)
 - Server **DLNA / UPnP** trovati automaticamente in rete locale
 - **Jellyfin**, **Emby**, **Plex** (con ripresa dal punto in cui avevi lasciato) e **WebDAV** (NAS, Nextcloud…)
 - **Flussi di rete**: URL HTTP/HTTPS, HLS (.m3u8), DASH (.mpd), playlist .m3u e .pls
@@ -69,15 +69,15 @@
 ### Download
 | File | Device |
 |---|---|
-| `MedioPlayer-1.0.3-webOS.ipk` | LG webOS TVs (Homebrew Channel or Developer Mode) |
-| `MedioPlayer-1.0.3.apk` | Android 5.0 or later |
-| `MedioPlayer-Setup-1.0.3.exe` | Windows 10/11, 64-bit |
-| `MedioPlayer-1.0.3-linux-x86_64.AppImage` | 64-bit Linux (any distribution) |
-| `MedioPlayer-1.0.3-linux-amd64.deb` | Ubuntu, Debian, Linux Mint |
+| `MedioPlayer-1.0.4-webOS.ipk` | LG webOS TVs (Homebrew Channel or Developer Mode) |
+| `MedioPlayer-1.0.4.apk` | Android 5.0 or later |
+| `MedioPlayer-Setup-1.0.4.exe` | Windows 10/11, 64-bit |
+| `MedioPlayer-1.0.4-linux-x86_64.AppImage` | 64-bit Linux (any distribution) |
+| `MedioPlayer-1.0.4-linux-amd64.deb` | Ubuntu, Debian, Linux Mint |
 
 ### Features
 **Sources**
-- USB sticks and drives, phone storage, SD card and **USB OTG storage**, PC drives and folders
+- USB sticks and drives, phone storage, SD card and **USB OTG storage**, PC drives, folders and USB sticks (**Internal storage and USB**)
 - **DLNA / UPnP** servers found automatically on the local network
 - **Jellyfin**, **Emby**, **Plex** (resuming where you left off) and **WebDAV** (NAS, Nextcloud…)
 - **Network streams**: HTTP/HTTPS URLs, HLS (.m3u8), DASH (.mpd), .m3u and .pls playlists
