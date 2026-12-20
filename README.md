@@ -3,7 +3,7 @@
 <h1 align="center">MedioPlayer</h1>
 
 <p align="center"><b>TV LG webOS · Android · Windows · Linux</b><br>
-<a href="https://github.com/medioman-ita/MedioPlayer/releases/latest">⬇️ Scarica / Download — versione / version 1.0.4</a><br>
+<a href="https://github.com/medioman-ita/MedioPlayer/releases/latest">⬇️ Scarica / Download — versione / version 1.0.5</a><br>
 <a href="#donazioni--donate">❤️ Sostieni il progetto / Support the project</a></p>
 
 ---
@@ -15,11 +15,11 @@
 ### Scarica
 | File | Dispositivo |
 |---|---|
-| `MedioPlayer-1.0.4-webOS.ipk` | TV LG webOS (Homebrew Channel o Developer Mode) |
-| `MedioPlayer-1.0.4.apk` | Android 5.0 o successivo |
-| `MedioPlayer-Setup-1.0.4.exe` | Windows 10/11 a 64 bit |
-| `MedioPlayer-1.0.4-linux-x86_64.AppImage` | Linux a 64 bit (qualsiasi distribuzione) |
-| `MedioPlayer-1.0.4-linux-amd64.deb` | Ubuntu, Debian, Linux Mint |
+| `MedioPlayer-1.0.5-webOS.ipk` | TV LG webOS (Homebrew Channel o Developer Mode) |
+| `MedioPlayer-1.0.5.apk` | Android 5.0 o successivo |
+| `MedioPlayer-Setup-1.0.5.exe` | Windows 10/11 a 64 bit |
+| `MedioPlayer-1.0.5-linux-x86_64.AppImage` | Linux a 64 bit (qualsiasi distribuzione) |
+| `MedioPlayer-1.0.5-linux-amd64.deb` | Ubuntu, Debian, Linux Mint |
 
 ### Funzioni
 **Sorgenti**
@@ -69,11 +69,11 @@
 ### Download
 | File | Device |
 |---|---|
-| `MedioPlayer-1.0.4-webOS.ipk` | LG webOS TVs (Homebrew Channel or Developer Mode) |
-| `MedioPlayer-1.0.4.apk` | Android 5.0 or later |
-| `MedioPlayer-Setup-1.0.4.exe` | Windows 10/11, 64-bit |
-| `MedioPlayer-1.0.4-linux-x86_64.AppImage` | 64-bit Linux (any distribution) |
-| `MedioPlayer-1.0.4-linux-amd64.deb` | Ubuntu, Debian, Linux Mint |
+| `MedioPlayer-1.0.5-webOS.ipk` | LG webOS TVs (Homebrew Channel or Developer Mode) |
+| `MedioPlayer-1.0.5.apk` | Android 5.0 or later |
+| `MedioPlayer-Setup-1.0.5.exe` | Windows 10/11, 64-bit |
+| `MedioPlayer-1.0.5-linux-x86_64.AppImage` | 64-bit Linux (any distribution) |
+| `MedioPlayer-1.0.5-linux-amd64.deb` | Ubuntu, Debian, Linux Mint |
 
 ### Features
 **Sources**
