@@ -1,9 +1,9 @@
 MedioPlayer
 Copyright (c) 2026 Marco Gratteri. Tutti i diritti riservati.
 
-Questo software (app per TV LG webOS, app Android e programma per Windows, con
-tutto il codice sorgente, le immagini e i loghi) è di proprietà esclusiva del
-titolare del copyright.
+Questo software (app per TV LG webOS, app Android e programma per Windows e
+Linux, con tutto il codice sorgente e l'interfaccia) è di proprietà esclusiva
+del titolare del copyright.
 
 Il codice è pubblicato in questa repository solo per poter essere consultato e
 per permettere l'installazione e l'aggiornamento delle versioni ufficiali
@@ -13,7 +13,7 @@ per permettere l'installazione e l'aggiornamento delle versioni ufficiali
   - scaricare, installare e usare le versioni ufficiali pubblicate dal titolare.
 
 Senza l'autorizzazione scritta del titolare NON è consentito:
-  - modificare il codice, le immagini o i loghi;
+  - modificare il codice o l'interfaccia;
   - distribuire o pubblicare versioni modificate, anche parziali;
   - copiare il codice o parti di esso in altri progetti;
   - vendere o distribuire il software con un altro nome.
