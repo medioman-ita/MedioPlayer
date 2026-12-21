@@ -130,5 +130,5 @@
 ### Homebrew Channel (webOS)
 Repository: `https://raw.githubusercontent.com/medioman-ita/MedioPlayer/main/repository/apps.json`
 
-© 2026 medioman-ita — Tutti i diritti riservati / All rights reserved. Vedi / See [LICENSE](LICENSE).
+© 2026 Marco Gratteri — Tutti i diritti riservati / All rights reserved. Vedi / See [LICENSE](LICENSE).
 Include / Includes hls.js, mpegts.js (Apache 2.0) e / and FFmpeg (GPL, Windows / Linux).
