@@ -30,7 +30,7 @@
 - **IP TV**: liste di canali M3U/M3U8 con gruppi, loghi e **Canali preferiti**; legge HLS e MPEG-TS e le intestazioni richieste dalle liste (User-Agent, Referer)
 - **Cambio canale con i tasti numerici** (anche a più cifre) nelle liste e durante la visione; i numeri premuti compaiono in alto a destra
 - **Canali preferiti con il loro numero**: scrivendolo il canale parte da qualsiasi punto, anche durante un file
-- **Tastiera numerica a schermo sulle TV LG**, per i telecomandi senza numeri: "Vai al canale numero…" nella lista dei canali e pulsante **123** mentre guardi un canale
+- **Tastierino numerico a schermo** in tutte le versioni: "Vai al canale numero…" nella lista dei canali e pulsante **123** mentre guardi un canale. Il canale parte da solo dopo 0,8 secondi, senza premere OK; utile anche con i telecomandi LG senza numeri
 
 **Riproduzione**
 - "**Continua a guardare**" con ripresa dal punto interrotto, le stesse tracce audio e sottotitoli scelte prima, e passaggio automatico al file successivo della cartella da qualsiasi fonte
@@ -85,7 +85,7 @@
 - **IPTV**: M3U/M3U8 channel lists with groups, logos and **Favourite channels**; plays HLS and MPEG-TS and honours the headers lists require (User-Agent, Referer)
 - **Change channel with the number keys** (multi-digit too) in lists and while watching; the typed numbers appear top right
 - **Favourite channels by number**: type it to start the channel from anywhere, even while a file is playing
-- **On-screen number pad on LG TVs**, for remotes without number keys: "Go to channel number…" in the channel list and the **123** button while watching a channel
+- **On-screen number pad** in every version: "Go to channel number…" in the channel list and the **123** button while watching a channel. The channel starts by itself after 0.8 seconds, no OK needed; handy with LG remotes that have no number keys
 
 **Playback**
 - "**Continue watching**" resumes where you stopped with the same audio and subtitle tracks you chose, and moves on to the next file in the folder from any source
