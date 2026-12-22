@@ -9,7 +9,7 @@
     {
       "id": "com.conemedia.player",
       "title": "MedioPlayer",
-      "shortDescription": "Lettore multimediale: USB, DLNA, Jellyfin, Emby, Plex, WebDAV, IP TV, sottotitoli · Media player: USB, DLNA, Jellyfin, Emby, Plex, WebDAV, IPTV, subtitles",
+      "shortDescription": "Lettore multimediale: DLNA, Jellyfin, Emby, Plex, WebDAV, IP TV, sottotitoli · Media player: DLNA, Jellyfin, Emby, Plex, WebDAV, IPTV, subtitles",
       "iconUri": "https://raw.githubusercontent.com/medioman-ita/MedioPlayer/main/repository/icon160.png",
       "manifestUrl": "https://raw.githubusercontent.com/medioman-ita/MedioPlayer/main/repository/com.conemedia.player.manifest.json",
       "category": "multimedia",
@@ -19,7 +19,7 @@
         "version": "1.0.8",
         "type": "web",
         "title": "MedioPlayer",
-        "appDescription": "Lettore multimediale / Media player: USB, DLNA, Jellyfin, Emby, Plex, WebDAV, IPTV",
+        "appDescription": "Lettore multimediale / Media player: DLNA, Jellyfin, Emby, Plex, WebDAV, IPTV",
         "iconUri": "https://raw.githubusercontent.com/medioman-ita/MedioPlayer/main/repository/icon160.png",
         "sourceUrl": "https://github.com/medioman-ita/MedioPlayer",
         "rootRequired": false,
