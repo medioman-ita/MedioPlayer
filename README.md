@@ -30,6 +30,7 @@
 - **IP TV**: liste di canali M3U/M3U8 con gruppi, loghi e **Canali preferiti**; legge HLS e MPEG-TS e le intestazioni richieste dalle liste (User-Agent, Referer)
 - **Cambio canale con i tasti numerici** (anche a più cifre) nelle liste e durante la visione; i numeri premuti compaiono in alto a destra
 - **Canali preferiti con il loro numero**: scrivendolo il canale parte da qualsiasi punto, anche durante un file
+- **Canale precedente e successivo** mentre guardi: frecce **◀ ▶** del telecomando o della tastiera quando i comandi non sono a schermo; su Android trascinando il dito in orizzontale. Compaiono numero e nome del canale
 - **Tastierino numerico a schermo** in tutte le versioni: "Vai al canale numero…" nella lista dei canali e pulsante **123** mentre guardi un canale. Il canale parte da solo dopo 0,8 secondi, senza premere OK; utile anche con i telecomandi LG senza numeri
 
 **Riproduzione**
@@ -85,6 +86,7 @@
 - **IPTV**: M3U/M3U8 channel lists with groups, logos and **Favourite channels**; plays HLS and MPEG-TS and honours the headers lists require (User-Agent, Referer)
 - **Change channel with the number keys** (multi-digit too) in lists and while watching; the typed numbers appear top right
 - **Favourite channels by number**: type it to start the channel from anywhere, even while a file is playing
+- **Previous and next channel** while watching: **◀ ▶** on the remote or keyboard when the controls are hidden; on Android, drag your finger sideways. The channel number and name appear on screen
 - **On-screen number pad** in every version: "Go to channel number…" in the channel list and the **123** button while watching a channel. The channel starts by itself after 0.8 seconds, no OK needed; handy with LG remotes that have no number keys
 
 **Playback**
