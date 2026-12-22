@@ -3,7 +3,7 @@
   "version": "1.0.8",
   "type": "web",
   "title": "MedioPlayer",
-  "appDescription": "Lettore multimediale / Media player: USB, DLNA, Jellyfin, Emby, Plex, WebDAV, IPTV",
+  "appDescription": "Lettore multimediale / Media player: DLNA, Jellyfin, Emby, Plex, WebDAV, IPTV",
   "iconUri": "https://raw.githubusercontent.com/medioman-ita/MedioPlayer/main/repository/icon160.png",
   "sourceUrl": "https://github.com/medioman-ita/MedioPlayer",
   "rootRequired": false,
