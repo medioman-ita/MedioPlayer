@@ -23,18 +23,19 @@
 
 ### Funzioni
 **Sorgenti**
-- Chiavette e dischi USB, memoria del telefono, scheda SD e **memorie USB OTG**, dischi, cartelle e chiavette del PC (**Memoria interna e USB**)
 - Server **DLNA / UPnP** trovati automaticamente in rete locale
+- **Memoria interna e USB** (Android, Windows e Linux; non sulle TV LG): memoria del telefono, scheda SD e **memorie USB OTG**, dischi, cartelle e chiavette del PC
 - **Jellyfin**, **Emby**, **Plex** (con ripresa dal punto in cui avevi lasciato) e **WebDAV** (NAS, Nextcloud…)
 - **Flussi di rete**: URL HTTP/HTTPS, HLS (.m3u8), DASH (.mpd), playlist .m3u e .pls
 - **IP TV**: liste di canali M3U/M3U8 con gruppi, loghi e **Canali preferiti**; legge HLS e MPEG-TS e le intestazioni richieste dalle liste (User-Agent, Referer)
 - **Cambio canale con i tasti numerici** (anche a più cifre) nelle liste e durante la visione; i numeri premuti compaiono in alto a destra
-- **Canali preferiti sui tasti 0–9**: tenendo premuto il numero per 0,8 secondi il canale parte da qualsiasi punto, anche durante un file
+- **Canali preferiti con il loro numero**: scrivendolo il canale parte da qualsiasi punto, anche durante un file
+- **Tastiera numerica a schermo sulle TV LG**, per i telecomandi senza numeri: "Vai al canale numero…" nella lista dei canali e pulsante **123** mentre guardi un canale
 
 **Riproduzione**
 - "**Continua a guardare**" con ripresa dal punto interrotto, le stesse tracce audio e sottotitoli scelte prima, e passaggio automatico al file successivo della cartella da qualsiasi fonte
 - Coda di riproduzione, ripeti (uno / tutti), casuale, velocità da 0,5x a 2x, timer di spegnimento, salto a un punto preciso
-- **Formato immagine** (adatta, riempi, ritaglia) che resta salvato per tutti i video
+- **Formato immagine** (Originale, Stira, 16:9, 4:3, Adatta allo schermo, Riempi lo schermo) che resta salvato per tutti i video, anche in 4K
 - Tracce audio multiple; sul PC anche audio **Dolby Digital (AC3), Dolby Digital Plus (E-AC3), DTS e TrueHD**, convertito al volo
 - Anteprima video con audio nella navigazione (TV e PC)
 - Apertura diretta dei file ("Apri con", doppio clic): parte subito e mette in coda il resto della cartella
@@ -77,18 +78,19 @@
 
 ### Features
 **Sources**
-- USB sticks and drives, phone storage, SD card and **USB OTG storage**, PC drives, folders and USB sticks (**Internal storage and USB**)
 - **DLNA / UPnP** servers found automatically on the local network
+- **Internal storage and USB** (Android, Windows and Linux; not on LG TVs): phone storage, SD card and **USB OTG storage**, PC drives, folders and USB sticks
 - **Jellyfin**, **Emby**, **Plex** (resuming where you left off) and **WebDAV** (NAS, Nextcloud…)
 - **Network streams**: HTTP/HTTPS URLs, HLS (.m3u8), DASH (.mpd), .m3u and .pls playlists
 - **IPTV**: M3U/M3U8 channel lists with groups, logos and **Favourite channels**; plays HLS and MPEG-TS and honours the headers lists require (User-Agent, Referer)
 - **Change channel with the number keys** (multi-digit too) in lists and while watching; the typed numbers appear top right
-- **Favourite channels on keys 0–9**: hold the number for 0.8 seconds to start the channel from anywhere, even while a file is playing
+- **Favourite channels by number**: type it to start the channel from anywhere, even while a file is playing
+- **On-screen number pad on LG TVs**, for remotes without number keys: "Go to channel number…" in the channel list and the **123** button while watching a channel
 
 **Playback**
 - "**Continue watching**" resumes where you stopped with the same audio and subtitle tracks you chose, and moves on to the next file in the folder from any source
 - Play queue, repeat (one / all), shuffle, speed from 0.5x to 2x, sleep timer, jump to a specific time
-- **Picture format** (fit, fill, crop) remembered for every video
+- **Picture format** (original, stretch, 16:9, 4:3, fit, fill) remembered for every video, including 4K
 - Multiple audio tracks; on PC also **Dolby Digital (AC3), Dolby Digital Plus (E-AC3), DTS and TrueHD** audio, converted on the fly
 - Video preview with sound while browsing (TV and PC)
 - Open files directly ("Open with", double-click): playback starts at once and the rest of the folder is queued
