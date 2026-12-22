@@ -5,24 +5,28 @@ Questo software (app per TV LG webOS, app Android e programma per Windows e
 Linux, con tutto il codice sorgente e l'interfaccia) è di proprietà esclusiva
 del titolare del copyright.
 
-Il codice è pubblicato in questa repository solo per poter essere consultato e
-per permettere l'installazione e l'aggiornamento delle versioni ufficiali
-(per esempio tramite webOS Homebrew Channel).
+Il codice sorgente non è pubblicato. Questa repository serve solo a presentare
+il programma e a permettere l'installazione e l'aggiornamento delle versioni
+ufficiali (per esempio tramite webOS Homebrew Channel).
 
 È consentito:
   - scaricare, installare e usare le versioni ufficiali pubblicate dal titolare.
 
 Senza l'autorizzazione scritta del titolare NON è consentito:
-  - modificare il codice o l'interfaccia;
+  - modificare il programma o l'interfaccia;
   - distribuire o pubblicare versioni modificate, anche parziali;
-  - copiare il codice o parti di esso in altri progetti;
+  - ricavare il codice o copiarne parti in altri progetti;
   - vendere o distribuire il software con un altro nome.
+
+Sono salvi i casi consentiti dalla legge. I componenti di terze parti inclusi
+nel programma restano soggetti alle rispettive licenze.
 
 IL SOFTWARE È FORNITO "COSÌ COM'È", SENZA GARANZIE DI ALCUN TIPO.
 
 ---
 
-All rights reserved. The source code is published for viewing and for
-installing the official releases only. Modifying, redistributing or reusing
-it, in whole or in part, requires the written permission of the copyright
-holder.
+All rights reserved. The source code is not published: this repository only
+presents the software and provides its official releases. Modifying,
+redistributing or reusing it, in whole or in part, requires the written
+permission of the copyright holder, except where the law allows it.
+Third-party components remain subject to their own licenses.
