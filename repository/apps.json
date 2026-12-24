@@ -25,9 +25,9 @@
         "rootRequired": false,
         "ipkUrl": "https://github.com/medioman-ita/MedioPlayer/releases/download/v1.0.8/MedioPlayer-1.0.8-webOS.ipk",
         "ipkHash": {
-          "sha256": "4553b0c7e94901d9ac55019816ba903e4b19ea18c8c1e5e35a47976b4fa88dcc"
+          "sha256": "2a7c5e6a7585e784e5307d8b264e52a69987ac2f29c5b0e43bf70b5e15ab825d"
         },
-        "ipkSize": 1119470
+        "ipkSize": 1120662
       }
     }
   ]
