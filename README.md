@@ -37,14 +37,15 @@
 - "**Continua a guardare**" con ripresa dal punto interrotto, le stesse tracce audio e sottotitoli scelte prima, e passaggio automatico al file successivo della cartella da qualsiasi fonte
 - Coda di riproduzione, ripeti (uno / tutti), casuale, velocità da 0,5x a 2x, timer di spegnimento, salto a un punto preciso
 - **Formato immagine** (Originale, Stira, 16:9, 4:3, Adatta allo schermo, Riempi lo schermo) che resta salvato per tutti i video, anche in 4K
-- Tracce audio multiple; sul PC anche audio **Dolby Digital (AC3), Dolby Digital Plus (E-AC3), DTS e TrueHD**, convertito al volo
+- Tracce audio multiple; sul PC anche audio **Dolby Digital (AC3), Dolby Digital Plus (E-AC3), DTS, TrueHD, MP2, WMA, ALAC** e altri, convertito al volo (anche nei canali IP TV)
 - Anteprima video con audio nella navigazione (TV e PC)
 - Apertura diretta dei file ("Apri con", doppio clic): parte subito e mette in coda il resto della cartella
 
 **Sottotitoli**
 - Esterni (.srt, .vtt, .ass) trovati da soli accanto al video, da server o da un indirizzo
 - **Sottotitoli contenuti nei file MKV** su TV, PC e Android, con la **lingua riconosciuta automaticamente** anche quando il file non la indica
-- Audio e sottotitoli nella lingua dell'app, oppure in quella scelta nelle Impostazioni; i **sottotitoli forzati** si attivano sempre
+- Audio e sottotitoli nella lingua dell'app, oppure in quella scelta nelle Impostazioni; i **sottotitoli forzati** si attivano da soli
+- Se attivi o disattivi i sottotitoli, la scelta **resta salvata** per i file successivi
 - **Aspetto personalizzabile**: dimensione, colore, posizione, sfondo e opacità dello sfondo; ritardo regolabile
 
 **Android**
@@ -54,6 +55,7 @@
 
 **PC Windows e Linux**
 - Rotellina del mouse per il volume, doppio clic per lo schermo intero, tasto destro per tornare indietro
+- **Tasti multimediali** della tastiera (play/pausa, precedente, successivo, stop) e file aperti dalle **cartelle di rete** (SMB)
 - Barra spaziatrice per pausa/riproduci e scorciatoie da tastiera (H home, Q coda, S sottotitoli, A audio, P preferiti, M muto, F schermo intero)
 - Barra di avanzamento cliccabile e trascinabile
 
@@ -93,14 +95,15 @@
 - "**Continue watching**" resumes where you stopped with the same audio and subtitle tracks you chose, and moves on to the next file in the folder from any source
 - Play queue, repeat (one / all), shuffle, speed from 0.5x to 2x, sleep timer, jump to a specific time
 - **Picture format** (original, stretch, 16:9, 4:3, fit, fill) remembered for every video, including 4K
-- Multiple audio tracks; on PC also **Dolby Digital (AC3), Dolby Digital Plus (E-AC3), DTS and TrueHD** audio, converted on the fly
+- Multiple audio tracks; on PC also **Dolby Digital (AC3), Dolby Digital Plus (E-AC3), DTS, TrueHD, MP2, WMA, ALAC** and other audio, converted on the fly (IPTV channels too)
 - Video preview with sound while browsing (TV and PC)
 - Open files directly ("Open with", double-click): playback starts at once and the rest of the folder is queued
 
 **Subtitles**
 - External (.srt, .vtt, .ass) found automatically next to the video, from servers or from an address
 - **Subtitles embedded in MKV files** on TV, PC and Android, with **automatic language detection** even when the file doesn't say
-- Audio and subtitles in the app language, or in the one chosen in Settings; **forced subtitles** are always turned on
+- Audio and subtitles in the app language, or in the one chosen in Settings; **forced subtitles** are turned on automatically
+- Turning subtitles on or off is **remembered** for the next files
 - **Customizable appearance**: size, colour, position, background and background opacity; adjustable delay
 
 **Android**
@@ -110,6 +113,7 @@
 
 **Windows and Linux PC**
 - Mouse wheel for volume, double-click for full screen, right-click to go back
+- **Media keys** on the keyboard (play/pause, previous, next, stop) and files opened from **network folders** (SMB)
 - Space bar for pause/play and keyboard shortcuts (H home, Q queue, S subtitles, A audio, P favourites, M mute, F full screen)
 - Clickable, draggable progress bar
 
