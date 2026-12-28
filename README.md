@@ -61,6 +61,7 @@
 
 **In generale**
 - Home personalizzabile: Preferiti, Canali preferiti e schede di "Sfoglia" spostabili a piacimento; sezioni e schede si possono **nascondere** e riattivare dalle Impostazioni
+- **Ricerca per nome** dentro la cartella aperta (lente in alto), anche fra tutti i canali di una lista IP TV
 - Cronologia, preferiti e impostazioni conservati anche dopo una reinstallazione o un aggiornamento
 - **9 lingue**: italiano, inglese, tedesco, francese, portoghese, spagnolo, russo, cinese e giapponese, scelte automaticamente in base alla lingua del dispositivo o dalle Impostazioni
 
@@ -119,6 +120,7 @@
 
 **General**
 - Customizable home: Favourites, Favourite channels and "Browse" cards can be rearranged freely; sections and tiles can be **hidden** and turned back on from Settings
+- **Search by name** inside the open folder (magnifying glass at the top), including all the channels of an IPTV list
 - History, favourites and settings are kept after reinstalling or updating
 - **9 languages**: Italian, English, German, French, Portuguese, Spanish, Russian, Chinese and Japanese, chosen automatically from the device language or in Settings
 
