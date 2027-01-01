@@ -128,12 +128,12 @@
 
 ## Donazioni / Donate
 
-🇮🇹 MedioPlayer è gratuito e senza pubblicità. Se ti piace e ti è utile, puoi offrirmi un caffè con PayPal: inquadra il codice con il telefono oppure apri il link.
+🇮🇹 MedioPlayer è gratuito e senza pubblicità. Se ti piace e ti è utile, puoi offrirmi un caffè su Ko-fi: inquadra il codice con il telefono oppure apri il link.
 
-🇬🇧 MedioPlayer is free and ad-free. If you like it and find it useful, you can buy me a coffee with PayPal: scan the code with your phone or open the link.
+🇬🇧 MedioPlayer is free and ad-free. If you like it and find it useful, you can buy me a coffee on Ko-fi: scan the code with your phone or open the link.
 
-<p align="center"><a href="https://www.paypal.me/mediomanITA/2EUR"><img src="donazione-qr.png" alt="PayPal: paypal.me/mediomanITA/2EUR" width="220"></a><br>
-<a href="https://www.paypal.me/mediomanITA/2EUR"><b>paypal.me/mediomanITA/2EUR</b></a></p>
+<p align="center"><a href="https://ko-fi.com/medioman_ita"><img src="donazione-qr.svg" alt="Ko-fi: ko-fi.com/medioman_ita" width="220"></a><br>
+<a href="https://ko-fi.com/medioman_ita"><b>ko-fi.com/medioman_ita</b></a></p>
 
 ---
 
